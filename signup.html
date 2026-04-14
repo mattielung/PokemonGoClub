@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sign Up</title>
+ 	<!--<link rel="stylesheet" type="text/css" href="stylesheets/mainstyle.css" > -->
+	<link rel="stylesheet" href="stylesheets/mainstyle.css" media="screen and (min-width: 769px)">
+	<link rel="stylesheet" href="stylesheets/mobile.css" media="screen and (max-width: 768px)">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+<body>
+
+<header>
+    <h1>Broward College Pokemon Go Club</h1>
+		<hr>
+		<img src="assets/pokeball.png" alt="Pokeball" width="300" height="300">   
+		<hr>
+	<h2>	
+		Sign up here to be part of the <em>fun!</em><br>
+	</h2>
+    <p> 
+		Working together we can catch pokemon from all regions
+	</p>
+	<ul>
+		<li>Kanto</li>
+		<li>Johto</li>
+		<li>Hoenn</li>
+		<li>Sinnoh</li>
+		<li>Unova</li>
+	</ul>   
+	<blockquote cite="https://en.wikipedia.org/wiki/Norman_J._Grossfeld">
+		<strong>"Gotta catch 'em all!"</strong>
+	</blockquote>
+	<nav>
+		<ul>
+		<li><a href="mainpage.html" >Home</a></li>
+		<li><a href="calendarpage.html">Calendar</a></li> 
+		<li><a href="signup.html" class="active">Sign Up</a></li>
+		</ul>
+	</nav>
+</header>
+<main>
+	<form action="#" method="POST">
+        <fieldset>
+            <legend>Personal Information</legend>
+
+            <label for="memberName">Full Name:</label><br>
+            <input type="text" id="memberName" name="memberName" required><br><br>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="password">Create Password:</label><br>
+            <input type="password" id="password" name="password" required><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Preferences</legend>
+
+            <p>Membership Type:</p>
+
+            <input type="radio" id="basic" name="membership" value="Basic" checked>
+            <label for="basic">Basic</label><br>
+
+            <input type="radio" id="premium" name="membership" value="Premium">
+            <label for="premium">Premium</label><br><br>
+
+            <p>Favorite Regions (Select all that apply):</p>
+
+            <input type="checkbox" id="hoenn" name="regions" value="hoenn">
+            <label for="hoenn">Hoenn</label><br>
+
+            <input type="checkbox" id="unova" name="regions" value="unova">
+            <label for="unova">Unova</label><br>
+
+            <input type="checkbox" id="sinnoh" name="regions" value="sinnoh">
+            <label for="sinnoh">Sinnoh</label><br><br>
+
+            <label for="age">Your Age Group:</label><br>
+            <select id="age" name="age">
+                <option value="Under 18">Under 18</option>
+                <option value="18-25">18–25</option>
+                <option value="26-40">26–40</option>
+                <option value="41+">41+</option>
+            </select><br><br>
+
+            <label for="favcolor">What is your favorite color:</label><br>
+            <input type="color" id="favcolor" name="favcolor"><br><br>
+
+            <label for="comments">What motivates you to play PokemonGO?</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="40"
+                placeholder="Tell us why you like playing..."></textarea><br><br>
+        </fieldset>
+		
+		<button type="submit" formaction="#">Submit Form</button>
+    
+		<input type="reset" value="Reset Form">
+
+    </form>
+</main>
+
+
+<footer>
+    <p>Copyright &copy; 2026 David Lung</p>
+</footer>
+
+</body>
+</html>
